@@ -1,3 +1,3 @@
 Welcome to the bridge-dockerize wiki!
 
-[AWS](ebs)
+[AWS EBS volume extend guide](aws_ebs_volume)
